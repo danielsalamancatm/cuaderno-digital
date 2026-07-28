@@ -61,7 +61,7 @@ const CONTENIDO_POR_GRADO = Object.freeze({
         recursosTexto: "Recursos de aprendizaje para tercer año:",
         recursosLista: [
             "Plantillas de Microsoft Word para mecanografía básica.",
-            "Tutorial: <a href='https://www.youtube.com' target='_blank' rel='noopener'>Creación de tu primer documento ilustrado</a>"
+            "Tutorial: <a href='https://danielsalamancatm.github.io/DivMultTERCERO/' target='_blank' rel='noopener'>Multiplicación y División</a>"
         ],
         pendientes: [
             "Redactar una pequeña historia corta en el procesador de textos.",
