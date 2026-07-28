@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Cuaderno Digital - Primaria</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- VISTA 1: PRINCIPAL (CURSOS) -->
+    <section class="vista-seccion active" id="vistaPrincipal" aria-label="Vista Principal de Cursos">
+        <header>
+            <div class="header-left">
+                <span aria-hidden="true" style="font-size: 1.6rem;">💻</span>
+                <div class="typewriter" id="typewriter"></div>
+            </div>
+        </header>
+
+        <main class="notebook">
+            <div class="paper">
+                Bienvenidos queridos estudiantes, esta página está dedicada para que todos ustedes puedan aprender computación.
+            </div>
+
+            <div class="cards-container" id="gridCursos"></div>
+        </main>
+
+        <footer class="status">Todos los derechos reservados © 2026 - Creado por Jimmy Cervantes A.</footer>
+    </section>
+
+    <!-- VENTANA MODAL DE PARALELO -->
+    <div class="modal-overlay" id="modalParalelo" role="dialog" aria-modal="true" aria-labelledby="titulo-curso">
+        <div class="caja-modal" id="cajaModalContent">
+            <h2 id="titulo-curso">Curso</h2>
+            <p class="subtitulo">Elige el paralelo</p>
+
+            <div class="botones-paralelo">
+                <button class="btn-paralelo" id="btnParaleloA" type="button" onclick="elegirParalelo('A')">Paralelo A</button>
+                <button class="btn-paralelo" id="btnParaleloB" type="button" onclick="elegirParalelo('B')">Paralelo B</button>
+            </div>
+
+            <div class="volver-modal">
+                <button type="button" onclick="cerrarParalelo()">← Volver a cursos</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- VISTA 2: ESTUDIANTES (LISTADO DINÁMICO) -->
+    <section class="vista-seccion vista-estudiantes" id="vistaEstudiantes" aria-label="Listado de Estudiantes">
+        <div class="contenedor-est">
+            <div class="volver-container" style="margin-bottom: 20px;">
+                <button class="btn-volver" type="button" onclick="irAVista('vistaPrincipal')">← Volver a cursos</button>
+            </div>
+
+            <div class="encabezado-est">
+                <h1 id="tituloCursoParalelo">Curso - Paralelo</h1>
+                <p class="subtitulo-est" style="color: #aaa; font-size: 14px;">Listado oficial de estudiantes y control de entregas</p>
+            </div>
+
+            <div class="grid-est" id="gridEstudiantes"></div>
+        </div>
+    </section>
+
+    <!-- VISTA 3: DETALLE DINÁMICO DE ESTUDIANTE -->
+    <section class="vista-seccion vista-detalle" id="vistaDetalle" aria-label="Detalle Dinámico del Estudiante">
+        <div class="contenedor">
+
+            <div class="barra-superior">
+                <button class="btn-volver" type="button" onclick="regresarAlListado()">← Volver al listado</button>
+                <div class="estrellas" id="estrellas" aria-label="Calificación SER"></div>
+            </div>
+
+            <div class="fila-superior">
+                <div class="caja-emoji">
+                    <picture id="emojiPicture"></picture>
+                </div>
+                <div class="caja-nombre">
+                    <div class="nombre-typewriter" id="nombreTypewriter"></div>
+                </div>
+            </div>
+
+            <h2 class="section-title">🌟 Centro de Control de Misiones (Desglose de Tareas)</h2>
+
+            <div class="grid-cuatro-cajas" id="gridTareas"></div>
+
+            <div class="seccion-card recursos" id="cardRecursos">
+                <h2>🎒 Casillero de Superrecursos</h2>
+                <p id="textoRecursos">Documentos de apoyo y herramientas recomendadas:</p>
+                <ul id="listaRecursos"></ul>
+            </div>
+
+            <div class="seccion-card tareas" id="cardPendientes">
+                <h2>🚀 Misiones Pendientes</h2>
+                <p>Actividades en desarrollo para completar tu aventura:</p>
+                <ul id="listaPendientes"></ul>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
