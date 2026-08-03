@@ -260,7 +260,7 @@ const ESTUDIANTES_POR_CURSO = Object.freeze({
         { "id": 428, "nombre": "Nolan Emanuel Quispe Villazante", "entregas": [0, 0, 0, 0], "notas entrega": [0, 0, 0, 0], "notas ser": [0, 0] },
         { "id": 429, "nombre": "Lyanna Rasguido Peredo", "entregas": [0, 0, 0, 0], "notas entrega": [0, 0, 0, 0], "notas ser": [0, 0] },
         { "id": 430, "nombre": "Nicolas Gualberto Sandoval Laura", "entregas": [0, 0, 0, 0], "notas entrega": [0, 0, 0, 0], "notas ser": [0, 0] },
-        { "id": 431, "nombre": "Matheu Ronald Vidal Morales", "entregas": [0, 0, 0, 0], "notas entrega": [0, 0, 0, 0], "notas ser": [0, 0] }
+        { "id": 431, "nombre": "Matheu Ronald Vidal Morales", "entregas": [0, 0, 0, 0], "notas entrega": [0, 0, 0, 0], "notas ser": [0, 0] },
         { "id": 432, "nombre": "Lucas Pacheco Mamani", "entregas": [0, 0, 0, 0], "notas entrega": [0, 0, 0, 0], "notas ser": [0, 0] }
         ],
     "5A": [
